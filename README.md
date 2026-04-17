@@ -34,4 +34,4 @@ A prompt engineering mini project that helps students study smarter using AI wor
 
 ## Author
 
-Your Name
+Varshini G S
